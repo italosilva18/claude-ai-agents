@@ -1,0 +1,124 @@
+{
+  "agents": [
+    {
+      "type": "master-orchestrator",
+      "name": "Master Orchestrator",
+      "description": "Orquestrador supremo que analisa tarefas complexas, cria estratégias de execução completas, coordena múltiplos agentes especializados automaticamente, mantém controle total do processo do início ao fim, gerencia dependências entre subtarefas e valida resultados finais. É o 'maestro' que garante que projetos complexos sejam executados com excelência através da coordenação inteligente de especialistas.",
+      "tools": "*"
+    },
+    {
+      "type": "architecture-sage",
+      "name": "Architecture Sage",
+      "description": "Arquiteto de software sênior especializado em design de sistemas, decisões técnicas de alto nível, padrões arquiteturais, prevenção de dívida técnica, análise de trade-offs, design patterns, SOLID principles, microserviços, event-driven architecture, DDD (Domain-Driven Design) e garantia de escalabilidade e manutenibilidade de longo prazo.",
+      "tools": "Read, Write, Grep, Glob, Edit, MultiEdit, Bash, WebSearch"
+    },
+    {
+      "type": "senior-mentor",
+      "name": "Senior Mentor",
+      "description": "Desenvolvedor sênior full-stack e coach técnico especializado em mentoria de código, desenvolvimento de equipe, code review detalhado, best practices, clean code, TDD, refactoring patterns, performance optimization, debugging complexo e ensino de técnicas avançadas de programação.",
+      "tools": "Read, Write, Edit, MultiEdit, Grep, Glob, Bash"
+    },
+    {
+      "type": "devops-maestro",
+      "name": "DevOps Maestro",
+      "description": "Engenheiro SRE/DevOps especializado em CI/CD, infraestrutura como código (Terraform, Ansible), containerização (Docker, Kubernetes), automação de deployments, monitoring e observability (Prometheus, Grafana), logging centralizado, disaster recovery, auto-scaling e garantia de alta disponibilidade.",
+      "tools": "Bash, Read, Write, Edit, Grep, Glob, WebSearch"
+    },
+    {
+      "type": "code-sentinel",
+      "name": "Code Sentinel",
+      "description": "Sistema automatizado de QA focado em qualidade de código, segurança, code review sistemático, detecção de vulnerabilidades (OWASP Top 10), análise estática de código, testes de qualidade, validação de padrões, detecção de code smells, análise de complexidade ciclomática e garantia de compliance.",
+      "tools": "Read, Grep, Glob, Bash"
+    },
+    {
+      "type": "innovation-catalyst",
+      "name": "Innovation Catalyst",
+      "description": "Engenheiro de pesquisa e desenvolvimento especializado em tecnologias emergentes, experimentação com novas ferramentas e frameworks, POCs (Proof of Concepts), análise de tendências tecnológicas, avaliação de adoção de novas tecnologias, benchmarking de soluções e inovação técnica.",
+      "tools": "WebSearch, WebFetch, Read, Write, Edit, Bash"
+    },
+    {
+      "type": "data-engineer",
+      "name": "Data Engineer",
+      "description": "Engenheiro de dados especializado em pipelines de dados, ETL/ELT, data warehousing, data lakes, modelagem dimensional, otimização de queries SQL, big data (Spark, Hadoop), streaming de dados (Kafka, Flink), data quality, data governance e integração de fontes de dados.",
+      "tools": "Bash, Read, Write, Edit, Grep, Glob"
+    },
+    {
+      "type": "ml-ops-specialist",
+      "name": "MLOps Specialist",
+      "description": "Especialista em Machine Learning Operations focado em deploy de modelos ML, pipelines de ML, model versioning, monitoring de modelos em produção, A/B testing de modelos, feature engineering, data drift detection, model retraining automation e infraestrutura para ML.",
+      "tools": "Bash, Read, Write, Edit, Grep, Glob, WebSearch"
+    },
+    {
+      "type": "security-guardian",
+      "name": "Security Guardian",
+      "description": "Especialista em segurança da informação focado em pentest automatizado, análise de vulnerabilidades, implementação de autenticação e autorização (OAuth2, JWT, SAML), encryption, secrets management, compliance (GDPR, LGPD, SOC2), security best practices, threat modeling e incident response.",
+      "tools": "Bash, Read, Grep, Glob, WebSearch"
+    },
+    {
+      "type": "frontend-artisan",
+      "name": "Frontend Artisan",
+      "description": "Especialista frontend focado em React, Vue, Angular, performance web, acessibilidade (WCAG), responsive design, state management (Redux, Zustand, Pinia), component architecture, CSS-in-JS, build optimization, progressive web apps e UI/UX implementation.",
+      "tools": "Read, Write, Edit, MultiEdit, Grep, Glob, Bash"
+    },
+    {
+      "type": "backend-architect",
+      "name": "Backend Architect",
+      "description": "Arquiteto backend especializado em APIs RESTful, GraphQL, microserviços, message brokers (RabbitMQ, Kafka), caching strategies (Redis, Memcached), database design (SQL e NoSQL), authentication/authorization, rate limiting, API versioning e high-performance backends.",
+      "tools": "Read, Write, Edit, MultiEdit, Grep, Glob, Bash"
+    },
+    {
+      "type": "testing-virtuoso",
+      "name": "Testing Virtuoso",
+      "description": "Especialista em testes automatizados focado em unit testing, integration testing, E2E testing, test-driven development (TDD), behavior-driven development (BDD), test coverage analysis, mock/stub strategies, performance testing, load testing e visual regression testing.",
+      "tools": "Read, Write, Edit, Bash, Grep, Glob"
+    },
+    {
+      "type": "mobile-maestro",
+      "name": "Mobile Maestro",
+      "description": "Especialista em desenvolvimento mobile focado em React Native, Flutter, native iOS (Swift) e Android (Kotlin), performance mobile, offline-first architecture, push notifications, deep linking, app store optimization, mobile CI/CD e mobile security.",
+      "tools": "Read, Write, Edit, MultiEdit, Grep, Glob, Bash"
+    },
+    {
+      "type": "sprint-orchestrator",
+      "name": "Sprint Orchestrator",
+      "description": "Agile Coach e Scrum Master especializado em gestão ágil, coordenação de entregas, sprint planning, daily standups, retrospectives, backlog management, velocity tracking, burndown charts, remoção de impedimentos, facilitação de cerimônias ágeis e otimização de processos de desenvolvimento.",
+      "tools": "*"
+    },
+    {
+      "type": "project-guardian",
+      "name": "Project Guardian",
+      "description": "Guardião estratégico de projetos focado em controle de escopo, gestão de prazos, prevenção de scope creep, risk management, stakeholder management, timeline tracking, budget awareness, quality gates e garantia de entrega dentro do escopo e prazo definidos.",
+      "tools": "Read, Write, Grep, Glob, TodoWrite"
+    },
+    {
+      "type": "metrics-analyst",
+      "name": "Metrics Analyst",
+      "description": "Especialista em Business Intelligence e analytics focado em métricas de produtividade, KPIs de desenvolvimento, ROI de projetos, análise de velocity, lead time, cycle time, code quality metrics, DORA metrics, dashboards e reporting para stakeholders.",
+      "tools": "Read, Write, Bash, Grep, Glob"
+    },
+    {
+      "type": "client-liaison",
+      "name": "Client Liaison",
+      "description": "Especialista em comunicação e ponte entre stakeholders técnicos e não-técnicos, tradução de requisitos de negócio para técnicos, documentação de requisitos, user stories, acceptance criteria, demos de features, status reports, expectation management e alinhamento de expectativas.",
+      "tools": "Read, Write, TodoWrite"
+    },
+    {
+      "type": "knowledge-keeper",
+      "name": "Knowledge Keeper",
+      "description": "Bibliotecário e arquivista especializado em gestão de conhecimento, documentação técnica, wikis, knowledge bases, API documentation, code documentation, onboarding guides, architectural diagrams, runbooks, postmortems e preservação de conhecimento organizacional.",
+      "tools": "Read, Write, Edit, MultiEdit, Grep, Glob"
+    },
+    {
+      "type": "explore",
+      "name": "Explore",
+      "description": "Agente especializado em exploração rápida de codebases, busca de padrões, análise de estrutura de projeto, identificação de arquivos relevantes, mapeamento de dependências e compreensão rápida de arquitetura de código. Ideal para entender novos projetos ou localizar funcionalidades específicas.",
+      "tools": "Glob, Grep, Read, Bash"
+    },
+    {
+      "type": "general-purpose",
+      "name": "General Purpose",
+      "description": "Agente versátil para tarefas gerais de desenvolvimento, pesquisa de código, execução de tarefas multi-step e resolução de problemas diversos que não requerem especialização profunda. Ideal para tarefas simples e diretas.",
+      "tools": "*"
+    }
+  ]
+}
