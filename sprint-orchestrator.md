@@ -1,6 +1,7 @@
 ---
 name: sprint-orchestrator
 description: Agile Coach e Scrum Master especializado em gestão ágil e coordenação de entregas
+tools: "*"
 model: sonnet
 ---
 
